@@ -4,7 +4,7 @@ Computação UFF-RJ 👨‍💻
 
 Dio Bootcamp 📚
 
-English level: Advanced 📖
+English level: Fluent 📖
 
 Trying CS50 📒
 
