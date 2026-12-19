@@ -31,12 +31,12 @@
 
 ## Selected work
 
-### OrquestradorCompras (private)
+### [OrquestradorCompras](https://github.com/Fonsecax/OrquestradorCompras)
 
 Purchase orchestration platform that centralizes orders, packages and delivery events in a single panel.
 
 - **ASP.NET Core 10** API with EF Core, PostgreSQL and JWT authentication.
-- **Go workers** for tracking updates and email ingestion.
+- **Go scraper** for incremental Gmail ingestion with OAuth, plus a background service integrated with LinkTrack for tracking updates.
 - Idempotent email ingestion, PBKDF2-SHA512 password hashing with constant-time comparison, configurable CORS and login rate limiting.
 - Docker Compose, EF Core migrations, unit tests and CI pipeline.
 
