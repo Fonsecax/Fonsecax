@@ -31,7 +31,7 @@
 
 ## Selected work
 
-### OrquestradorCompras
+### OrquestradorCompras (private)
 
 Purchase orchestration platform that centralizes orders, packages and delivery events in a single panel.
 
@@ -40,7 +40,7 @@ Purchase orchestration platform that centralizes orders, packages and delivery e
 - Idempotent email ingestion, PBKDF2-SHA512 password hashing with constant-time comparison, configurable CORS and login rate limiting.
 - Docker Compose, EF Core migrations, unit tests and CI pipeline.
 
-### Apogeu
+### Apogeu (private)
 
 Multi-tenant platform for managing sports training centers, split into focused services.
 
@@ -49,7 +49,7 @@ Multi-tenant platform for managing sports training centers, split into focused s
 - **`apogeu-frontend` / `apogeu-mobile`**: React 19 + TypeScript + Bun, with a mobile-first PWA.
 - Containerized releases published to GHCR with SemVer tags and automated deploys.
 
-### URL-Shortener
+### [URL-Shortener](https://github.com/Fonsecax/URL-Shortener)
 
 Go URL shortener built as a study of persistence, concurrency and HTTP semantics.
 
